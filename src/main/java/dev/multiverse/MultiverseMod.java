@@ -34,7 +34,12 @@ public class MultiverseMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		dev.multiverse.world.PortalBlock.register();
+		MultiverseConfig.load();
+		if (MultiverseConfig.portalBlock()) {
+			dev.multiverse.world.PortalBlock.register();
+		} else {
+			LOGGER.info("portalBlock is off: portals are shown with particles and the mod is optional on clients.");
+		}
 		net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry.clientboundPlay().register(dev.multiverse.net.HardcorePayload.TYPE, dev.multiverse.net.HardcorePayload.CODEC);
 		CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> MvCommand.register(dispatcher));
 

@@ -2,6 +2,10 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions before 1.0 are betas.
 
+## 0.31.0
+### Added
+- The client mod is optional: with `{ "portalBlock": false }` in `config/multiverse.json` no block is registered, portals are shown with colored particles and players without the mod can join.
+
 ## 0.29.3
 ### Fixed
 - Sleeping, monster spawning and sunburn in a Multiverse world now follow the world's own time instead of the vanilla world's.

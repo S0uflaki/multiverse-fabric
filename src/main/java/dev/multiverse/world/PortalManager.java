@@ -266,8 +266,55 @@ public final class PortalManager {
 		}
 		teleportPlayers(server);
 		long t = server.getTickCount();
-		if (t % 20 == 0) {
+		if (PortalBlock.INSTANCE == null) {
+			if (t % 4 == 0) {
+				particles(server);
+			}
+		} else if (t % 20 == 0) {
 			ensureBlocks(server);
+		}
+	}
+
+	private static final java.util.Random RANDOM = new java.util.Random();
+
+	/**
+	 * Darstellung ohne Client-Mod (portalBlock aus): farbige Partikel im Portalbereich, dort wo Spieler in der Naehe sind
+	 * (Fenster um den Spieler, damit auch grosse Portale dicht wirken).
+	 */
+	private static void particles(MinecraftServer server) {
+		final double reach = 14.0;
+		for (Portal portal : PORTALS.values()) {
+			ServerLevel level = levelOf(server, portal.dim());
+			if (level == null) {
+				continue;
+			}
+			net.minecraft.core.particles.DustParticleOptions dust = new net.minecraft.core.particles.DustParticleOptions(rgb(portal.color()), 1.2F);
+			for (ServerPlayer player : level.players()) {
+				double[] lo = {portal.x1(), portal.y1(), portal.z1()};
+				double[] hi = {portal.x2() + 1.0, portal.y2() + 1.0, portal.z2() + 1.0};
+				double[] pp = {player.getX(), player.getY() + 1.0, player.getZ()};
+				double volume = 1.0;
+				boolean far = false;
+				for (int i = 0; i < 3; i++) {
+					double l = Math.max(lo[i], pp[i] - reach);
+					double h = Math.min(hi[i], pp[i] + reach);
+					if (l > h) {
+						far = true;
+						break;
+					}
+					lo[i] = l;
+					hi[i] = h;
+					volume *= Math.max(h - l, 1.0);
+				}
+				if (far) {
+					continue;
+				}
+				int count = (int) Math.min(160, Math.max(12, volume * 2.5));
+				for (int i = 0; i < count; i++) {
+					level.sendParticles(dust, lo[0] + RANDOM.nextDouble() * (hi[0] - lo[0]), lo[1] + RANDOM.nextDouble() * (hi[1] - lo[1]),
+						lo[2] + RANDOM.nextDouble() * (hi[2] - lo[2]), 1, 0.0, 0.0, 0.0, 0.0);
+				}
+			}
 		}
 	}
 

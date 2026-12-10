@@ -177,6 +177,22 @@ Hardcore-Welt, bekommt er seine normale Spielart zurück. Ein Op kann ihn mit `/
 Ausschalten (`false`) leert die Todesliste. Die Herz-Anzeige im Hardcore-Stil passt sich beim Betreten der Welt sofort an (der Mod
 muss dafür auch auf dem Client installiert sein).
 
+## Client-Mod optional
+
+Standardmäßig sind Portale **echte Blöcke** (Textur, Schwindel-Effekt und Partikel wie beim Nether-Portal, in 16 Farben). Dafür muss der
+Mod auf Server **und** Client installiert sein. Soll der Mod auf dem Client **nicht nötig** sein, setze in `config/multiverse.json`
+(auf dem Server, bzw. im Spiel bei Einzelspieler):
+
+```
+{ "portalBlock": false }
+```
+
+und starte neu. Dann trägt der Mod keinen Block ein, und **Spieler ohne den Mod können beitreten**. Portale werden dann mit farbigen
+Partikeln gezeigt, und wer hineinläuft, wird sofort teleportiert (ohne Wartezeit und ohne Schwindel-Effekt). Alles andere
+(Welten, Gruppen, Befehle, Menü, Reisepunkte, Import, Zugang, Weltgrenze ...) funktioniert ohne Client-Mod. Nur die Hardcore-Herzen passen
+sich nach einem Weltwechsel erst nach dem nächsten Anmelden an. Beim Wechsel der Einstellung verschwinden bereits gesetzte Portalblöcke
+beim Laden der Chunks; mit `true` werden sie wieder gesetzt.
+
 ## Eigene Portale
 
 Der gewählte Quader wird mit einem eigenen, animierten Portalblock in 16 Farben (wie das Nether-Portal) und farbigen

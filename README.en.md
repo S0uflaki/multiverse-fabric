@@ -177,6 +177,21 @@ their normal game mode back. An op can revive them with `/mv world revive <world
 death list. The hardcore-style heart display changes as soon as you enter the world (the mod must also be
 installed on the client).
 
+## Client mod optional
+
+By default portals are **real blocks** (texture, dizzy effect and particles like a nether portal, in 16 colors). For this the mod must
+be installed on the server **and** the client. If the mod should **not be required** on the client, set in `config/multiverse.json`
+(on the server, or in the game folder for singleplayer):
+
+```
+{ "portalBlock": false }
+```
+
+and restart. The mod then registers no block and **players without the mod can join**. Portals are shown with colored particles, and
+whoever walks in is teleported immediately (no wait and no dizzy effect). Everything else (worlds, groups, commands, menu, travel
+points, import, access, world border ...) works without the client mod. Only the hardcore hearts update after a world switch only
+on the next login. When you change the setting, already placed portal blocks disappear when their chunks load; with `true` they are placed again.
+
 ## Custom portals
 
 The chosen box is displayed with a custom animated portal block in 16 colors (like the nether portal) and colored
