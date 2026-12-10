@@ -370,7 +370,6 @@ public final class TravelManager {
 		server.execute(() -> {
 			PortalManager.disarm(player);
 			PortalManager.teleportTo(player, dest);
-			PortalManager.playTravelSound(server, player);
 		});
 	}
 }

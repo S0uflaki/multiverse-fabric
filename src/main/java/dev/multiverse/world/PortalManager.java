@@ -601,10 +601,6 @@ public final class PortalManager {
 		}
 	}
 
-	public static void playTravelSound(MinecraftServer server, ServerPlayer player) {
-		runCommand(server, "execute as " + player.getUUID() + " at @s run playsound minecraft:block.portal.travel master @s ~ ~ ~ 0.4 1.2");
-	}
-
 	/** Reisepunkte, die auf ein umbenanntes Portal zeigen. */
 	static void retargetTravel(MinecraftServer server, String oldName, String newName) {
 		TravelManager.portalRenamed(server, oldName, newName);
