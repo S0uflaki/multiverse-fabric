@@ -192,6 +192,16 @@ whoever walks in is teleported immediately (no wait and no dizzy effect). Everyt
 points, import, access, world border ...) works without the client mod. Only the hardcore hearts update after a world switch only
 on the next login. When you change the setting, already placed portal blocks disappear when their chunks load; with `true` they are placed again.
 
+**Difference with and without the client mod:**
+
+| | With client mod (`portalBlock: true`, default) | Without client mod (`portalBlock: false`) |
+|---|---|---|
+| Players without the mod can join | no | yes |
+| Portal look | real block, nether portal look in 16 colors | colored particles |
+| Entering a portal | wait time and colored dizzy effect | instant teleport |
+| Hardcore hearts | change immediately when entering the world | update only after the next login |
+| Worlds, groups, commands, menu, travel points, import, access, world border | work | work |
+
 ## Custom portals
 
 The chosen box is displayed with a custom animated portal block in 16 colors (like the nether portal) and colored

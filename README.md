@@ -193,6 +193,16 @@ Partikeln gezeigt, und wer hineinläuft, wird sofort teleportiert (ohne Wartezei
 sich nach einem Weltwechsel erst nach dem nächsten Anmelden an. Beim Wechsel der Einstellung verschwinden bereits gesetzte Portalblöcke
 beim Laden der Chunks; mit `true` werden sie wieder gesetzt.
 
+**Unterschied mit und ohne Client-Mod:**
+
+| | Mit Client-Mod (`portalBlock: true`, Standard) | Ohne Client-Mod (`portalBlock: false`) |
+|---|---|---|
+| Spieler ohne Mod können beitreten | nein | ja |
+| Portal-Darstellung | echter Block, Netherportal-Look in 16 Farben | farbige Partikel |
+| Betreten eines Portals | Wartezeit und farbiger Schwindel-Effekt | sofortiger Teleport |
+| Hardcore-Herzen | wechseln sofort beim Betreten der Welt | passen sich erst nach dem nächsten Anmelden an |
+| Welten, Gruppen, Befehle, Menü, Reisepunkte, Import, Zugang, Weltgrenze | funktionieren | funktionieren |
+
 ## Eigene Portale
 
 Der gewählte Quader wird mit einem eigenen, animierten Portalblock in 16 Farben (wie das Nether-Portal) und farbigen
