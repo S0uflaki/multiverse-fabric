@@ -1,0 +1,7 @@
+{
+	"required": false,
+	"package": "dev.multiverse.mixin.client",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["SpriteContentsMixin", "ClientLevelDataAccessor", "HudMixin"],
+	"injectors": { "defaultRequire": 0 }
+}

@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "multiverse",
+	"version": "${version}",
+	"name": "Multiverse",
+	"description": "Multiple worlds with their own Nether and End, custom portals and travel points, per-group player data and per-world settings, created at runtime. Must be installed on server AND client. / Mehrere Welten zur Laufzeit mit eigenem Nether und End, eigene Portale und Reisepunkte, Spielerdaten pro Gruppe und Einstellungen pro Welt. Auf Server UND Client installieren.",
+	"authors": ["S0uflaki"],
+	"contact": {
+		"homepage": "https://github.com/S0uflaki/multiverse-fabric",
+		"sources": "https://github.com/S0uflaki/multiverse-fabric",
+		"issues": "https://github.com/S0uflaki/multiverse-fabric/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/multiverse/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.multiverse.MultiverseMod"],
+		"client": ["dev.multiverse.client.MultiverseClient"]
+	},
+	"mixins": ["multiverse.mixins.json", {"config": "multiverse.client.mixins.json", "environment": "client"}],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

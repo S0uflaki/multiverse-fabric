@@ -1,0 +1,100 @@
+{
+ "variants": {
+  "axis=x,color=white": {
+   "model": "multiverse:block/portal_white_ns"
+  },
+  "axis=z,color=white": {
+   "model": "multiverse:block/portal_white_ew"
+  },
+  "axis=x,color=orange": {
+   "model": "multiverse:block/portal_orange_ns"
+  },
+  "axis=z,color=orange": {
+   "model": "multiverse:block/portal_orange_ew"
+  },
+  "axis=x,color=magenta": {
+   "model": "multiverse:block/portal_magenta_ns"
+  },
+  "axis=z,color=magenta": {
+   "model": "multiverse:block/portal_magenta_ew"
+  },
+  "axis=x,color=light_blue": {
+   "model": "multiverse:block/portal_light_blue_ns"
+  },
+  "axis=z,color=light_blue": {
+   "model": "multiverse:block/portal_light_blue_ew"
+  },
+  "axis=x,color=yellow": {
+   "model": "multiverse:block/portal_yellow_ns"
+  },
+  "axis=z,color=yellow": {
+   "model": "multiverse:block/portal_yellow_ew"
+  },
+  "axis=x,color=lime": {
+   "model": "multiverse:block/portal_lime_ns"
+  },
+  "axis=z,color=lime": {
+   "model": "multiverse:block/portal_lime_ew"
+  },
+  "axis=x,color=pink": {
+   "model": "multiverse:block/portal_pink_ns"
+  },
+  "axis=z,color=pink": {
+   "model": "multiverse:block/portal_pink_ew"
+  },
+  "axis=x,color=gray": {
+   "model": "multiverse:block/portal_gray_ns"
+  },
+  "axis=z,color=gray": {
+   "model": "multiverse:block/portal_gray_ew"
+  },
+  "axis=x,color=light_gray": {
+   "model": "multiverse:block/portal_light_gray_ns"
+  },
+  "axis=z,color=light_gray": {
+   "model": "multiverse:block/portal_light_gray_ew"
+  },
+  "axis=x,color=cyan": {
+   "model": "multiverse:block/portal_cyan_ns"
+  },
+  "axis=z,color=cyan": {
+   "model": "multiverse:block/portal_cyan_ew"
+  },
+  "axis=x,color=purple": {
+   "model": "multiverse:block/portal_purple_ns"
+  },
+  "axis=z,color=purple": {
+   "model": "multiverse:block/portal_purple_ew"
+  },
+  "axis=x,color=blue": {
+   "model": "multiverse:block/portal_blue_ns"
+  },
+  "axis=z,color=blue": {
+   "model": "multiverse:block/portal_blue_ew"
+  },
+  "axis=x,color=brown": {
+   "model": "multiverse:block/portal_brown_ns"
+  },
+  "axis=z,color=brown": {
+   "model": "multiverse:block/portal_brown_ew"
+  },
+  "axis=x,color=green": {
+   "model": "multiverse:block/portal_green_ns"
+  },
+  "axis=z,color=green": {
+   "model": "multiverse:block/portal_green_ew"
+  },
+  "axis=x,color=red": {
+   "model": "multiverse:block/portal_red_ns"
+  },
+  "axis=z,color=red": {
+   "model": "multiverse:block/portal_red_ew"
+  },
+  "axis=x,color=black": {
+   "model": "multiverse:block/portal_black_ns"
+  },
+  "axis=z,color=black": {
+   "model": "multiverse:block/portal_black_ew"
+  }
+ }
+}

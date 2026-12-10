@@ -1,0 +1,84 @@
+{
+ "sources": [
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_white"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_orange"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_magenta"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_light_blue"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_yellow"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_lime"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_pink"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_gray"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_light_gray"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_cyan"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_purple"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_blue"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_brown"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_green"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_red"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:block/nether_portal",
+   "sprite": "multiverse:block/portal_black"
+  }
+ ]
+}
