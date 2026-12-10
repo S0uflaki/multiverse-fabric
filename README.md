@@ -174,8 +174,9 @@ Lodestone-Kompasse, die auf die alte Welt zeigen. Die Vanilla-Welt lässt sich n
 Die Schwierigkeit dort ist immer `hard`, und wer in dieser Welt stirbt, kann dort nur noch zuschauen (Zuschauermodus). Die Liste der
 Toten wird gespeichert und gilt auch nach einem Neustart. In anderen Welten spielt der Spieler normal weiter; verlässt er die
 Hardcore-Welt, bekommt er seine normale Spielart zurück. Ein Op kann ihn mit `/mv world revive <welt> <spieler>` wiederbeleben.
-Ausschalten (`false`) leert die Todesliste. Die Herz-Anzeige im Hardcore-Stil passt sich beim Betreten der Welt sofort an (der Mod
-muss dafür auch auf dem Client installiert sein).
+Ausschalten (`false`) leert die Todesliste. Die Herz-Anzeige im Hardcore-Stil passt sich beim Betreten der Welt sofort an, aber nur mit dem Mod auf dem Client. Ohne Client-Mod
+bleiben die Herzen normal: Ein Server kann dem Client das Hardcore-Flag nach dem Beitritt nicht mehr ändern. Die Hardcore-Regeln
+(Zuschauermodus nach dem Tod, Schwierigkeit `hard`) gelten trotzdem.
 
 ## Client-Mod optional
 
@@ -189,8 +190,8 @@ Mod auf Server **und** Client installiert sein. Soll der Mod auf dem Client **ni
 
 und starte neu. Dann trägt der Mod keinen Block ein, und **Spieler ohne den Mod können beitreten**. Portale werden dann mit farbigen
 Partikeln gezeigt, und wer hineinläuft, wird sofort teleportiert (ohne Wartezeit und ohne Schwindel-Effekt). Alles andere
-(Welten, Gruppen, Befehle, Menü, Reisepunkte, Import, Zugang, Weltgrenze ...) funktioniert ohne Client-Mod. Nur die Hardcore-Herzen passen
-sich nach einem Weltwechsel erst nach dem nächsten Anmelden an. Beim Wechsel der Einstellung verschwinden bereits gesetzte Portalblöcke
+(Welten, Gruppen, Befehle, Menü, Reisepunkte, Import, Zugang, Weltgrenze ...) funktioniert ohne Client-Mod. Nur die Hardcore-Herzen bleiben
+ohne Client-Mod normal (siehe Tabelle). Beim Wechsel der Einstellung verschwinden bereits gesetzte Portalblöcke
 beim Laden der Chunks; mit `true` werden sie wieder gesetzt.
 
 **Unterschied mit und ohne Client-Mod:**
@@ -200,7 +201,7 @@ beim Laden der Chunks; mit `true` werden sie wieder gesetzt.
 | Spieler ohne Mod können beitreten | nein | ja |
 | Portal-Darstellung | echter Block, Netherportal-Look in 16 Farben | farbige Partikel |
 | Betreten eines Portals | Wartezeit und farbiger Schwindel-Effekt | sofortiger Teleport |
-| Hardcore-Herzen | wechseln sofort beim Betreten der Welt | passen sich erst nach dem nächsten Anmelden an |
+| Hardcore-Herzen | wechseln sofort beim Betreten der Welt | bleiben normal (die Hardcore-Regeln gelten trotzdem) |
 | Welten, Gruppen, Befehle, Menü, Reisepunkte, Import, Zugang, Weltgrenze | funktionieren | funktionieren |
 
 ## Eigene Portale

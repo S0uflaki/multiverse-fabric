@@ -174,8 +174,9 @@ world are not adjusted. The vanilla world cannot be renamed.
 `hardcore`): difficulty there is always `hard`, and anyone who dies in that world can only spectate there (spectator mode). The
 list of the dead is stored and survives restarts. In other worlds the player plays normally; when leaving the hardcore world they get
 their normal game mode back. An op can revive them with `/mv world revive <world> <player>`. Turning it off (`false`) clears the
-death list. The hardcore-style heart display changes as soon as you enter the world (the mod must also be
-installed on the client).
+death list. The hardcore-style heart display changes as soon as you enter the world, but only with the mod on the client. Without the client mod
+the hearts stay normal: a server cannot change the hardcore flag on the client after joining. The hardcore rules (spectator mode after
+death, difficulty `hard`) still apply.
 
 ## Client mod optional
 
@@ -189,8 +190,8 @@ be installed on the server **and** the client. If the mod should **not be requir
 
 and restart. The mod then registers no block and **players without the mod can join**. Portals are shown with colored particles, and
 whoever walks in is teleported immediately (no wait and no dizzy effect). Everything else (worlds, groups, commands, menu, travel
-points, import, access, world border ...) works without the client mod. Only the hardcore hearts update after a world switch only
-on the next login. When you change the setting, already placed portal blocks disappear when their chunks load; with `true` they are placed again.
+points, import, access, world border ...) works without the client mod. Only the hardcore hearts stay
+normal without the client mod (see table). When you change the setting, already placed portal blocks disappear when their chunks load; with `true` they are placed again.
 
 **Difference with and without the client mod:**
 
@@ -199,7 +200,7 @@ on the next login. When you change the setting, already placed portal blocks dis
 | Players without the mod can join | no | yes |
 | Portal look | real block, nether portal look in 16 colors | colored particles |
 | Entering a portal | wait time and colored dizzy effect | instant teleport |
-| Hardcore hearts | change immediately when entering the world | update only after the next login |
+| Hardcore hearts | change immediately when entering the world | stay normal (hardcore rules still apply) |
 | Worlds, groups, commands, menu, travel points, import, access, world border | work | work |
 
 ## Custom portals
